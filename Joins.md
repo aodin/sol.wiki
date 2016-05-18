@@ -1,5 +1,3 @@
-# Joins
-
 An example schema with foreign keys, adapted from `sol_test.go`, for performing joins:
 
 ```go
